@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IntelliTranslate</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<div id="toast" class="toast">
+    Action completed successfully!
+</div>
+
+<body>
+
+<div class="app-container">
+
+<header class="header">
+
+<div class="logo-section">
+
+<div class="logo">
+🌐
+</div>
+
+<div>
+<h1>IntelliTranslate</h1>
+<p>Translate instantly across multiple languages</p>
+</div>
+
+</div>
+
+<button id="themeBtn" class="theme-btn">
+🌙
+</button>
+
+</header>
+
+<div class="translator-card">
+
+<div class="hero-text">
+<h2>Language Translator</h2>
+<p>Type your text and get instant translations with speech support.</p>
+</div>
+
+<div class="language-row">
+
+<div class="language-box">
+
+<label>Source Language</label>
+
+<select id="sourceLang"></select>
+
+</div>
+
+<button class="swap-btn" onclick="swapLanguages()">
+⇄
+</button>
+
+<div class="language-box">
+
+<label>Target Language</label>
+
+<select id="targetLang"></select>
+
+</div>
+
+</div>
+
+<div class="text-grid">
+
+<div class="text-panel">
+
+<div class="panel-header">
+
+<span>Input Text</span>
+
+<span>
+Characters:
+<span id="charCount">0</span>
+</span>
+
+</div>
+
+<textarea
+id="inputText"
+placeholder="Enter text here..."
+></textarea>
+
+</div>
+
+<div class="text-panel">
+
+<div class="panel-header">
+
+<span>Translated Text</span>
+
+</div>
+
+<textarea
+id="outputText"
+readonly
+placeholder="Translation appears here..."
+></textarea>
+
+</div>
+
+</div>
+
+<div id="loading" class="loading">
+
+<div class="spinner"></div>
+
+<span>Translating...</span>
+
+</div>
+
+<div class="actions">
+
+<button
+class="action-btn primary"
+onclick="copyText()">
+📋 Copy
+</button>
+
+<button
+class="action-btn secondary"
+onclick="speakText()">
+🔊 Speak
+</button>
+
+<button
+class="action-btn warning"
+onclick="clearHistory()">
+🗑️ Clear History
+</button>
+
+<button
+class="action-btn danger"
+onclick="clearText()">
+🗑 Clear
+</button>
+
+</div>
+
+</div>
+
+<div class="history-card">
+
+<div class="history-header">
+
+🕒 Recent Translations
+
+</div>
+
+<div id="historyList">
+
+<div class="history-item">
+
+No translations yet
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+</p>
+
+</footer>
+
+</div>
+
+<script src="translator.js"></script>
+
+</body>
+
+</html>
