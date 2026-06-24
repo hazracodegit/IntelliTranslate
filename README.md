@@ -91,8 +91,7 @@ https://your-project-link.com
 ## 📌 Future Improvements
 
 * Add user authentication for saving translation history
-* Implement caching for repeated translations
-* Add speech-to-text input feature
+
 
 
 ---
